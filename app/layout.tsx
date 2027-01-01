@@ -6,9 +6,9 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
-  title: { default: "Allen & Cooper | AI infrastructure for institutional capital", template: "%s | Allen & Cooper" },
+  title: { default: "Allen & Cooper | Research for the decisions that matter", template: "%s | Allen & Cooper" },
   description: site.description,
-  keywords: ["AI investment research", "institutional AI consultancy", "investment workflow automation", "automated investment desk", "capital allocation technology"],
+  keywords: ["macroeconomic research", "market intelligence", "investment research", "institutional research"],
   openGraph: { title: "Allen & Cooper", description: site.description, type: "website", url: site.url },
   robots: { index: true, follow: true },
 };

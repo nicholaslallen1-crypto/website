@@ -9,7 +9,7 @@ export function Footer() {
         <div className="footer-main">
           <div className="footer-brand-block">
             <Logo light />
-            <p>AI-powered research infrastructure and consultancy for institutions that manage capital.</p>
+            <p>Independent research and market intelligence for readers, professionals and institutions.</p>
           </div>
           <div className="footer-links">
             <span>EXPLORE</span>
@@ -17,14 +17,14 @@ export function Footer() {
           </div>
           <div className="footer-links">
             <span>INFORMATION</span>
-            <Link href="/insights">Perspectives</Link>
+            <Link href="/insights">Insights</Link>
             <Link href="/contact">Enquire</Link>
             <Link href="/legal">Legal & disclosures</Link>
           </div>
         </div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} Allen & Cooper. All rights reserved.</span>
-          <span>Lower-cost intelligence. Human oversight. Regulation aware.</span>
+          <span>Research first. Regulation aware. Built to scale.</span>
         </div>
       </div>
     </footer>
