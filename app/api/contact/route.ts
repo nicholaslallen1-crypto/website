@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 export const runtime="nodejs";
-const subjects=new Set(["Retail research","Institutional research","Strategy roadmap","Partnership","General enquiry"]);
+const subjects=new Set(["AI investment research","AI workflow automation","Institutional AI consultancy","Data and quant infrastructure","Partnership","General enquiry"]);
 function isString(x:unknown,max:number){return typeof x==="string"&&x.length<=max;}
 function clean(s:string){return s.replace(/[<>\u0000-\u001f]/g, " ").trim();}
 export async function POST(request:Request){

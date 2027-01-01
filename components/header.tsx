@@ -23,7 +23,7 @@ export function Header() {
           ))}
         </nav>
         <Link className="header-contact" href="/contact">
-          Start a conversation <span aria-hidden="true">↗</span>
+          Discuss your workflow
         </Link>
         <button
           type="button"
@@ -40,7 +40,6 @@ export function Header() {
         {nav.map((item) => (
           <Link key={item.href} href={item.href} onClick={() => setOpen(false)}>
             {item.label}
-            <span aria-hidden="true">↗</span>
           </Link>
         ))}
       </nav>
