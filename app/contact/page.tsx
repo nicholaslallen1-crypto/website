@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
+import { PageHero, Eyebrow } from "@/components/ui";
 import { ContactForm } from "@/components/contact-form";
-import { Eyebrow, PageHero } from "@/components/ui";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = { title: "Contact", description: "Contact Allen & Cooper about AI investment research, workflow automation and institutional consultancy." };
@@ -13,4 +13,5 @@ export default function Contact() {
     </>
   );
 }
+
 
