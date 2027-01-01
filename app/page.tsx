@@ -62,7 +62,7 @@ export default function Home() {
 
       <section className="section intro-section">
         <div className="container intro-grid">
-          <div><Eyebrow>THE THESIS</Eyebrow><h2>Capital managers already have <em>news.</em></h2></div>
+          <div><Eyebrow>THE THESIS</Eyebrow><h2>Capital managers already have <em>information.</em></h2></div>
           <div><p className="large-copy">They need more leverage from the work behind the decision.</p><p>Allen & Cooper helps institutions modernise research collection, synthesis, monitoring, reporting and investment-committee preparation. The aim is practical: perform a defined desk function with an AI-enabled system that is more economical to run, transparent enough to challenge and designed around human accountability.</p><Link href="/about" className="text-link">Why Allen & Cooper <ArrowUpRight size={17} /></Link></div>
         </div>
       </section>
