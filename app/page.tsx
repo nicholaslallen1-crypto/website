@@ -4,17 +4,17 @@ import { CTA, Eyebrow, SectionHeading } from "@/components/ui";
 import { productTiers } from "@/lib/site";
 
 const pillars = [
-  { n: "01", title: "Macro", text: "Growth, inflation, policy and liquidity across market regimes." },
-  { n: "02", title: "Equities", text: "Fundamentals, valuation frameworks and catalyst analysis." },
-  { n: "03", title: "Rates", text: "Duration, credit conditions and drivers of repricing." },
-  { n: "04", title: "FX & commodities", text: "Capital flows, supply-demand dynamics and real-economy signals." },
-  { n: "05", title: "Cross-asset", text: "The transmission of economic forces between markets." },
+  { n: "01", title: "Hedge funds", text: "Automate repeatable research and monitoring around the investment process already in place." },
+  { n: "02", title: "Asset managers", text: "Give lean teams broader analytical coverage without adding the same cost base linearly." },
+  { n: "03", title: "Insurers", text: "Create consistent research trails, scenario views and committee-ready reporting." },
+  { n: "04", title: "Pension funds", text: "Make institutional research more efficient while preserving governance and accountability." },
+  { n: "05", title: "Other capital managers", text: "Design a practical AI layer around the workflows that matter most to your organisation." },
 ];
 
 const disciplines = [
   { icon: ChartNoAxesCombined, no: "01", title: "Quantitative modelling", text: "Systematic analysis of market data, drivers and probabilistic relationships." },
   { icon: ScanSearch, no: "02", title: "Fundamental research", text: "Structured examination of businesses, valuation and economic sensitivities." },
-  { icon: Globe2, no: "03", title: "Macroeconomic context", text: "Cross-asset interpretation of the economic and policy environment." },
+  { icon: Globe2, no: "03", title: "Institutional AI context", text: "Decision-context interpretation of the economic and policy environment." },
   { icon: Compass, no: "04", title: "Research discipline", text: "Explicit assumptions, transparent limitations and ongoing reassessment." },
 ];
 
@@ -27,22 +27,22 @@ export default function Home() {
         <div className="hero-orbit" aria-hidden="true" />
         <div className="container hero-content">
           <div className="hero-left">
-            <Eyebrow light>MACROECONOMICS · MARKETS · INVESTMENT RESEARCH</Eyebrow>
-            <h1>Research for the <em>decisions</em> that matter.</h1>
-            <p>Allen & Cooper turns complex economic and financial data into clear, disciplined insight for readers, professionals and institutions.</p>
+            <Eyebrow light>AI SOLUTIONS FOR CAPITAL MANAGERS</Eyebrow>
+            <h1>Institutional intelligence. <em>Lower operating cost.</em></h1>
+            <p>Allen & Cooper builds AI-powered research and workflow systems for hedge funds, asset managers, insurers, pension funds and other institutions that manage capital.</p>
             <div className="hero-actions">
-              <Link href="/offerings" className="btn btn-ivory">Explore our offerings <ArrowUpRight size={16} /></Link>
-              <Link href="/methodology" className="subtle-link light-link">How we work <ArrowRight size={16} /></Link>
+              <Link href="/offerings" className="btn btn-ivory">Explore solutions <ArrowUpRight size={16} /></Link>
+              <Link href="/methodology" className="subtle-link light-link">Discuss your workflow <ArrowRight size={16} /></Link>
             </div>
             <div className="hero-metrics" aria-label="Firm positioning">
-              <div className="hero-metric"><strong>01</strong><span>Independent outlook</span></div>
-              <div className="hero-metric"><strong>02</strong><span>Evidence-led process</span></div>
-              <div className="hero-metric"><strong>03</strong><span>Built to scale</span></div>
+              <div className="hero-metric"><strong>01</strong><span>Lower cost to serve</span></div>
+              <div className="hero-metric"><strong>02</strong><span>Human oversight</span></div>
+              <div className="hero-metric"><strong>03</strong><span>Built for institutions</span></div>
             </div>
           </div>
-          <div className="hero-visual" aria-label="Abstract analytical framework">
+          <div className="hero-visual" aria-label="Abstract AI investment desk framework">
             <div className="data-chart">
-              <div className="chart-head"><span>ALLEN & COOPER / FRAMEWORK</span><span>GLOBAL · CROSS-ASSET</span></div>
+              <div className="chart-head"><span>ALLEN & COOPER / AI DESK</span><span>INSTITUTIONAL · AUDITABLE</span></div>
               <svg viewBox="0 0 470 300" role="img" aria-label="Decorative analytical lines" preserveAspectRatio="none">
                 <defs><linearGradient id="fade" x1="0" x2="1"><stop offset="0" stopColor="#bba17c" stopOpacity="0.08" /><stop offset="1" stopColor="#e4c77d" stopOpacity="0.95" /></linearGradient></defs>
                 {[55, 110, 165, 220, 275].map((y) => <line key={y} x1="0" y1={y} x2="470" y2={y} stroke="#34485c" strokeWidth="1" />)}
@@ -50,26 +50,26 @@ export default function Home() {
                 <polyline points="0,228 35,201 65,210 95,177 130,190 155,142 180,154 205,111 239,128 267,88 289,115 321,70 349,80 375,46 400,67 431,35 470,17" fill="none" stroke="url(#fade)" strokeWidth="2.3" />
                 <polyline points="0,250 30,240 70,243 112,217 149,226 181,205 214,220 240,185 275,193 315,172 353,180 391,148 420,158 470,133" fill="none" stroke="#66849b" strokeWidth="1.5" strokeOpacity=".8" />
               </svg>
-              <div className="chart-foot"><span>FUNDAMENTALS × MACRO × QUANT</span><span>RESEARCH / 01</span></div>
-              <div className="chart-callout">From signal to strategic context.</div>
+              <div className="chart-foot"><span>DATA × MODELS × OVERSIGHT</span><span>SYSTEM / 01</span></div>
+              <div className="chart-callout">From data to decision support.</div>
             </div>
           </div>
         </div>
-        <div className="container hero-bottom"><span>RESEARCH DOMAINS</span><div>Macro <i /> Equities <i /> Rates <i /> FX <i /> Commodities</div></div>
+        <div className="container hero-bottom"><span>BUILT FOR CAPITAL MANAGERS</span><div>Hedge funds <i /> Asset managers <i /> Insurers <i /> Pension funds</div></div>
       </section>
 
-      <section className="signal-strip"><div className="container signal-strip-inner"><strong>One firm. A <em>scalable research architecture.</em></strong><span>Retail research → institutional research → future strategy</span></div></section>
+      <section className="signal-strip"><div className="container signal-strip-inner"><strong>One firm. A <em>lower-cost investment desk architecture.</em></strong><span>Research → automation → future allocation support</span></div></section>
 
       <section className="section intro-section">
         <div className="container intro-grid">
-          <div><Eyebrow>THE FIRM</Eyebrow><h2>Clarity through <em>independent analysis.</em></h2></div>
-          <div><p className="large-copy">Markets are complex. Research should make them more intelligible.</p><p>Allen & Cooper is building a research-led market-intelligence business. We connect observable data, fundamental assessment and macroeconomic context without confusing evidence with conviction.</p><Link href="/about" className="text-link">More about the firm <ArrowUpRight size={17} /></Link></div>
+          <div><Eyebrow>THE THESIS</Eyebrow><h2>Capital managers already have <em>news.</em></h2></div>
+          <div><p className="large-copy">They need more leverage from the work behind the decision.</p><p>Allen & Cooper helps institutions modernise research collection, synthesis, monitoring, reporting and investment-committee preparation. The aim is practical: perform a defined desk function with an AI-enabled system that is more economical to run, transparent enough to challenge and designed around human accountability.</p><Link href="/about" className="text-link">Why Allen & Cooper <ArrowUpRight size={17} /></Link></div>
         </div>
       </section>
 
       <section className="section tinted">
         <div className="container">
-          <SectionHeading eyebrow="THE PRODUCT LADDER" title="Start with insight. Build toward strategy." description="The firm is designed to serve different levels of sophistication over time, with each tier adding depth, customisation and responsibility." />
+          <SectionHeading eyebrow="THE SOLUTION ARCHITECTURE" title="Start with a workflow. Scale into a desk." description="Every engagement begins with a specific operating problem. The architecture can grow from one research workflow into a broader institutional intelligence layer, while future regulated services remain clearly staged." />
           <div className="product-grid">
             {productTiers.map((tier) => (
               <Link href="/offerings" className={tier.statusTone === "future" ? "product-card product-card--future" : "product-card"} key={tier.number}>
@@ -84,19 +84,19 @@ export default function Home() {
       </section>
 
       <section className="section research-section">
-        <div className="container"><SectionHeading eyebrow="OUR COVERAGE" title="A connected view of global markets." description="We examine the forces shaping financial assets, from individual company fundamentals to the macroeconomic conditions that move across borders." />
+        <div className="container"><SectionHeading eyebrow="WHO WE SERVE" title="Built for institutions that manage capital." description="The best fit is a team with a real investment process, meaningful research overhead and a reason to improve its return on operating cost." />
           <div className="pillars">{pillars.map((pillar) => <Link href="/research" className="pillar" key={pillar.n}><span className="pillar-number">{pillar.n} / RESEARCH</span><h3>{pillar.title}</h3><p>{pillar.text}</p><ArrowUpRight className="pillar-arrow" size={20} /></Link>)}</div>
         </div>
       </section>
 
       <section className="section approach-section">
         <div className="container approach-grid">
-          <div><Eyebrow>RESEARCH PHILOSOPHY</Eyebrow><h2>Insight built from evidence, not assumption.</h2><p>Our process is designed to give each conclusion a clear evidential foundation, make uncertainty visible and keep the work open to revision.</p><Link href="/methodology" className="btn btn-navy">Our methodology <ArrowUpRight size={16} /></Link></div>
+          <div><Eyebrow>THE OPERATING PRINCIPLE</Eyebrow><h2>Take work out of the desk. Keep judgement in the room.</h2><p>AI should reduce repetitive cost and increase analytical capacity, not turn an opaque model into an unaccountable decision-maker. Our approach keeps the system useful, reviewable and tied to a defined institutional workflow.</p><Link href="/methodology" className="btn btn-navy">See our approach <ArrowUpRight size={16} /></Link></div>
           <div className="approach-items">{disciplines.map(({ icon: Icon, no, title, text }) => <div key={no}><Icon /><span>{no}</span><h3>{title}</h3><p>{text}</p></div>)}</div>
         </div>
       </section>
 
-      <section className="section feature-band"><div className="container feature-grid"><div><Layers3 size={27} /><h3>Independent by design.</h3><p>Structured perspectives developed through analysis rather than market consensus.</p></div><div><ChartNoAxesCombined size={27} /><h3>Cross-asset in scope.</h3><p>Understanding the transmission of macro and fundamental forces between markets.</p></div><div><ScanSearch size={27} /><h3>Methodical in process.</h3><p>Separating observations, assumptions, scenarios and implications.</p></div></div></section>
+      <section className="section feature-band"><div className="container feature-grid"><div><Layers3 size={27} /><h3>Lower cost per workflow.</h3><p>Replace expensive, manual processes with a system scoped to the work that needs to be done.</p></div><div><ChartNoAxesCombined size={27} /><h3>Consistent research memory.</h3><p>Preserve sources, assumptions, outputs and feedback so work compounds instead of disappearing into inboxes.</p></div><div><ScanSearch size={27} /><h3>Ready for controls.</h3><p>Make validation, human review, permissions and limitations part of the operating design from the start.</p></div></div></section>
       <CTA />
     </>
   );

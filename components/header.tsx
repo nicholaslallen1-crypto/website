@@ -23,7 +23,7 @@ export function Header() {
           ))}
         </nav>
         <Link className="header-contact" href="/contact">
-          Start a conversation <span aria-hidden="true">↗</span>
+          Discuss your workflow <span aria-hidden="true">↗</span>
         </Link>
         <button
           type="button"
