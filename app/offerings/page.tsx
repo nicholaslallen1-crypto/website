@@ -6,12 +6,12 @@ import { productTiers } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: "Offerings",
-  description: "Allen & Cooper's product architecture across retail research, institutional research and future strategy.",
+  description: "AI-powered investment research and consultancy for institutional capital managers.",
 };
 
 const currentServices = [
-  { title: "Retail research", description: "Readable, data-backed commentary that makes macroeconomics and markets accessible without losing analytical substance.", points: ["Monthly research and market commentary", "Clear explanations of economic and market developments", "Charts, summaries and educational context"] },
-  { title: "Institutional research", description: "Bespoke market intelligence for professional teams that need deeper coverage, more context and a research process shaped around their questions.", points: ["Macroeconomic and market regime analysis", "Custom indicators, datasets and chart packs", "Private reporting, briefings and dashboards"] },
+  { title: "AI investment research", description: "AI-assisted research workflows designed to help institutions perform defined analytical functions more economically.", points: ["Automated research and data synthesis", "Scenario analysis and monitoring", "Source-linked reporting with human review"] },
+  { title: "Institutional AI consultancy", description: "Bespoke AI consultancy for hedge funds, asset managers, insurers, pension funds and other capital managers seeking to modernise research workflows.", points: ["Research workflow and cost assessment", "AI system design and integration", "Implementation planning and human oversight"] },
 ];
 
 const futureServices = [
@@ -23,7 +23,7 @@ const futureServices = [
 export default function Offerings() {
   return (
     <>
-      <PageHero eyebrow="OFFERINGS & PRODUCT ARCHITECTURE" title="A platform designed to compound." description="Allen & Cooper starts with research and market intelligence, then creates a clear pathway toward deeper professional strategy work. Each tier is staged deliberately." />
+      <PageHero eyebrow="OFFERINGS & PRODUCT ARCHITECTURE" title="A platform designed to compound." description="Allen & Cooper focuses on AI-powered research and consultancy for institutional capital managers. Future strategy capabilities remain subject to review." />
       <section className="section">
         <div className="container">
           <div className="product-intro"><SectionHeading eyebrow="THE LADDER" title="Three levels of sophistication." /><p>The product range is structured around client need, analytical depth and regulatory responsibility. Current services are presented plainly; future tiers are signposted without being advertised as available.</p></div>
@@ -36,7 +36,7 @@ export default function Offerings() {
 
       <section className="section tinted">
         <div className="container">
-          <SectionHeading eyebrow="AVAILABLE NOW" title="Research with a clear job to do." description="The current focus is on high-quality research products and bespoke market-intelligence work. Commercial terms are scoped around the brief rather than presented as a one-size-fits-all menu." />
+          <SectionHeading eyebrow="AVAILABLE NOW" title="AI research and consultancy." description="We scope AI research and consultancy around the institution’s existing process, with the aim of reducing operating costs while maintaining analytical quality." />
           <div className="scope-grid">
             {currentServices.map((service) => <article className="scope-card" key={service.title}><div className="scope-card-top"><span className="status-pill">Current focus</span><ArrowUpRight size={20} /></div><h3>{service.title}</h3><p>{service.description}</p><ul>{service.points.map((point) => <li key={point}><Check size={15} />{point}</li>)}</ul><Link className="text-link" href="/contact">Discuss this service <ArrowUpRight size={16} /></Link></article>)}
           </div>
@@ -52,7 +52,7 @@ export default function Offerings() {
         </div>
       </section>
 
-      <section className="section tinted"><div className="container"><SectionHeading eyebrow="DEVELOPMENT PATH" title="Build credibility before complexity."/><div className="roadmap"><div className="roadmap-step"><span>STAGE 01</span><h3>Build the audience</h3><p>Launch accessible research, publishing discipline and a trusted point of view.</p></div><div className="roadmap-step"><span>STAGE 02</span><h3>Monetise expertise</h3><p>Develop recurring professional research and institutional reporting standards.</p></div><div className="roadmap-step"><span>STAGE 03</span><h3>Review strategy products</h3><p>Consider theses and portfolio work only after legal and regulatory review.</p></div><div className="roadmap-step"><span>STAGE 04</span><h3>Earn the right to scale</h3><p>Explore capital management when research, systems, regulation and track record support it.</p></div></div></div></section>
+      <section className="section tinted"><div className="container"><SectionHeading eyebrow="DEVELOPMENT PATH" title="Build credibility before complexity."/><div className="roadmap"><div className="roadmap-step"><span>STAGE 01</span><h3>Build the audience</h3><p>Identify institutional research workflows suitable for AI assistance.</p></div><div className="roadmap-step"><span>STAGE 02</span><h3>Monetise expertise</h3><p>Develop and evaluate bespoke systems against the existing process.</p></div><div className="roadmap-step"><span>STAGE 03</span><h3>Review strategy products</h3><p>Consider theses and portfolio work only after legal and regulatory review.</p></div><div className="roadmap-step"><span>STAGE 04</span><h3>Earn the right to scale</h3><p>Explore capital management when research, systems, regulation and track record support it.</p></div></div></div></section>
       <CTA title="Tell us what you need to understand." description="Start with the question, the market and the decision it supports. We will route the enquiry to the right part of the research architecture." />
     </>
   );
