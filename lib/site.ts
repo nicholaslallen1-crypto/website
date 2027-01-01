@@ -1,52 +1,52 @@
 export const site = {
   name: "Allen & Cooper",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://allenandcooper.com",
-  tagline: "Research for the decisions that matter.",
+  tagline: "AI infrastructure for institutional capital.",
   description:
-    "Allen & Cooper is an independent macroeconomic, market-intelligence and investment research firm built for a changing investment landscape.",
+    "Allen & Cooper builds AI-powered research and workflow systems for hedge funds, asset managers, insurers, pension funds and other institutional capital managers.",
   companyNumber: "Available on request",
   registeredOffice: "Available on request",
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "Enquiries available via the contact form",
   regulatoryStatus:
-    "The firm is currently presenting research and market-intelligence services. Any regulated strategy or capital-management offering is subject to separate legal and regulatory review.",
+    "The firm currently presents AI research, workflow automation and consultancy services. Any regulated investment advice, portfolio management or capital-management offering is subject to separate legal and regulatory review.",
 };
 
 export const nav = [
   { label: "About", href: "/about" },
-  { label: "Offerings", href: "/offerings" },
-  { label: "Research", href: "/research" },
-  { label: "Methodology", href: "/methodology" },
-  { label: "Insights", href: "/insights" },
+  { label: "Solutions", href: "/offerings" },
+  { label: "AI Research", href: "/research" },
+  { label: "Approach", href: "/methodology" },
+  { label: "Perspectives", href: "/insights" },
   { label: "Contact", href: "/contact" },
 ];
 
 export const productTiers = [
   {
     number: "01",
-    label: "Research & intelligence",
-    title: "Make the market more intelligible.",
+    label: "AI research desk",
+    title: "A lower-cost research function.",
     description:
-      "Accessible macroeconomic and market research for curious readers, retail investors, universities and investment communities.",
-    audience: "Retail research",
-    status: "Current focus",
+      "AI-enabled research infrastructure that helps a defined desk function produce consistent, auditable analytical output with human oversight.",
+    audience: "Hedge funds & asset managers",
+    status: "Available now",
     statusTone: "current",
   },
   {
     number: "02",
-    label: "Professional research",
-    title: "Turn evidence into an institutional edge.",
+    label: "Workflow automation",
+    title: "Take manual work out of the desk.",
     description:
-      "Bespoke research, dashboards and market intelligence for professional investors, research teams, family offices and institutions.",
-    audience: "Institutional research",
-    status: "Current focus",
+      "Automate research collection, synthesis, reporting, monitoring and investment-committee preparation around the systems a team already uses.",
+    audience: "Insurers, pensions & institutions",
+    status: "Available now",
     statusTone: "current",
   },
   {
     number: "03",
-    label: "Strategy & capital",
-    title: "A roadmap for higher-conviction work.",
+    label: "Capital allocation systems",
+    title: "Decision support that scales with trust.",
     description:
-      "Investment theses, portfolio strategy and eventual capital management are planned as later-stage capabilities, subject to legal and regulatory review.",
+      "Future investment theses, portfolio strategy and capital-management capabilities may follow only after appropriate evidence, governance and regulatory review.",
     audience: "Future regulated tiers",
     status: "Roadmap",
     statusTone: "future",
