@@ -33,7 +33,7 @@ export function ContactForm() {
       <label>Message <span>*</span><textarea name="message" required minLength={15} maxLength={5000} rows={6} placeholder="Which desk process would you like to make more efficient?" /></label>
       <div className="honey" aria-hidden="true"><label>Leave this field blank<input type="text" name="website" tabIndex={-1} autoComplete="off" /></label></div>
       <p className="form-privacy">By submitting, you acknowledge that your information will be used to respond to your enquiry. See our <a href="/legal#privacy">privacy information</a>.</p>
-      <button className="btn btn-navy form-submit" disabled={status === "loading"} type="submit">{status === "loading" ? "Sending…" : "Send enquiry"}</button>
+      <button className="btn btn-navy form-submit" disabled={status === "loading"} type="submit">{status === "loading" ? "Sending…" : "Send enquiry"}<span>↗</span></button>
       {message && <p className={status === "success" ? "form-message is-success" : "form-message is-error"} role="status">{message}</p>}
     </form>
   );
